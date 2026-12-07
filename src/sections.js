@@ -9,7 +9,7 @@ const logo = `<img class="brand-logo" src="${media}logo.svg" alt="RutasEC" width
 
 const navLinks = [
   ['ecuador', 'Inicio'], ['red', 'Destinos'], ['modalidades', 'Cómo funciona'],
-  ['pasajero', 'Pasajeros'], ['standard', 'Standard'], ['premium', 'Premium'], ['asociar', 'Contacto'],
+  ['pasajero', 'Pasajeros'], ['standard', 'Standard'], ['premium', 'Premium'], ['super-premium', 'Super Premium'], ['asociar', 'Contacto'],
 ];
 
 export function photo(name, alt, { eager = false, className = '' } = {}) {
@@ -21,7 +21,7 @@ export function photo(name, alt, { eager = false, className = '' } = {}) {
 }
 
 const sectionTitle = (label, title, extra = '') => `<p class="eyebrow">${label}</p><h2 ${extra}>${title}</h2>`;
-const actLink = (id, label, style = 'ink-link') => `<a class="${style}" href="#${id}">${label} ${arrow}</a>`;
+const actLink = (id, label, style = 'commercial-button') => `<a class="${style}" href="#${id}">${label} ${arrow}</a>`;
 const badge = label => `<span class="demo-label">${label}</span>`;
 const capture = (file, alt) => `<figure class="scene-capture phone"><img src="${media}app-${file}.webp" alt="${alt}" loading="lazy" decoding="async"></figure>`;
 
@@ -128,15 +128,30 @@ const operators = {
 };
 
 const enterprise = {
-  id: 'premium', label: 'RutasEC Premium', title: 'Tu marca. Toda tu operación.',
+  id: 'premium', label: 'RutasEC Premium', title: 'Todo tu negocio en una sola aplicación.',
   beats: [
-    { label: 'Tu mini app', title: 'Un espacio con tu marca', copy: 'Personaliza tu perfil, logotipo, colores y servicios. Comparte tu enlace para vender en tu propia mini app y mantén tus salidas visibles en el buscador de RutasEC.', image: 'premium-ventas', alt: 'Pasajera haciendo una reserva desde el teléfono', preview: ['Vista de una operadora', 'Andes Movilidad', 'Rutas · Horarios · Reservar'], links: [['premium-marca', 'Probar personalización'], ['premium-demo', 'Ver ejemplos de marca']] },
-    { label: 'Operaciones', title: 'Cada salida, coordinada', copy: 'Asigna a una persona y a un vehículo desde despacho. Durante el viaje, el equipo consulta en qué ruta va la unidad, quién conduce y a qué hora llegará.', image: 'premium-despacho', alt: 'Responsable de despacho supervisando una flota de transporte ecuatoriana', preview: ['Centro de operaciones', 'Cuenca → Guayaquil', 'Vehículo y conductor asignados'], links: [['premium-operaciones', 'Abrir mapa de flota']] },
+    { label: 'Tu mini app', title: 'Un espacio con tu marca', copy: 'Personaliza tu perfil, logotipo, colores y servicios. Comparte tu enlace para vender en tu propia mini app y mantén tus salidas visibles en el buscador de RutasEC.', image: 'premium-ventas', alt: 'Pasajera haciendo una reserva desde el teléfono', preview: ['Vista de una operadora', 'Andes Movilidad', 'Rutas · Horarios · Reservar'], links: [['premium-demo', 'Explorar toda la empresa'], ['premium-marca', 'Probar personalización']] },
+    { label: 'Operaciones', title: 'Cada salida, coordinada', copy: 'Asigna a una persona y a un vehículo desde despacho. Durante el viaje, el equipo consulta en qué ruta va la unidad, quién conduce y a qué hora llegará.', image: 'premium-despacho', alt: 'Responsable de despacho supervisando una flota de transporte ecuatoriana', preview: ['Centro de operaciones', 'Cuenca → Guayaquil', 'Vehículo y conductor asignados'], links: [['premium-operaciones', 'Centro de operaciones'], ['premium-conectada', 'Escaneo QR y operación diaria']] },
     { label: 'Flota y equipo', title: 'Tu flota lista para salir', copy: 'Consulta el odómetro, los documentos y el próximo mantenimiento de cada unidad. Vincula los turnos y licencias de tus conductores a los viajes que tienen asignados.', image: 'premium-taller', alt: 'Mecánico y conductor revisan una furgoneta en el taller', preview: ['Ficha del vehículo', 'Revisión programada', 'Disponible después del servicio'], links: [['premium-flota', 'Ver ficha del vehículo'], ['premium-personal', 'Ver perfil del empleado']] },
     { label: 'Ventas y caja', title: 'Del boleto a la caja', copy: 'Cada reserva se relaciona con su pasajero y su viaje. Registra cobros, pagos y gastos por unidad y consulta los comprobantes asociados en Finanzas.', image: 'premium-finanzas', alt: 'Dos personas de una operadora revisan los comprobantes del día', preview: ['Venta directa', 'Boleto confirmado', 'Cobro vinculado al viaje'], links: [['premium-ventas', 'Simular una reserva'], ['premium-finanzas', 'Abrir Finanzas']] },
     { label: 'Reportes', title: 'Decide con tu operación a la vista', copy: 'Compara ocupación, ventas y costos por ruta o vehículo. La suscripción reúne reportes, gestión y comercialización con el alcance acordado para tu operadora.', image: 'ops', alt: 'Equipo de una operadora revisando resultados de operación', preview: ['Reportes de operación', 'Rendimiento por ruta', 'Ventas · Ocupación · Costos'], links: [['premium-reportes', 'Explorar reportes'], ['premium-conectada', 'Ver el flujo completo'], ['premium-suscripcion', 'Consultar suscripción']] },
   ],
 };
+
+const intelligent = {
+  id: 'super-premium', label: 'CONECTA Super Premium', title: 'Tu empresa operada por inteligencia artificial.',
+  beats: [
+    {label:'Control autónomo', title:'Delega la operación, conserva el control.', copy:'La inteligencia artificial de CONECTA conecta personal, flota, rutas, ventas y finanzas. El objetivo es que ejecute las tareas autorizadas bajo las reglas de tu empresa. No necesitas contratar ni configurar modelos de IA.', image:'premium-despacho', alt:'Centro de operaciones de una empresa de transporte', badge:'Operación autónoma · alcance previsto', links:[['super-control','Ver control autónomo'],['super-dia','Ver informe diario']]},
+    {label:'Operación diaria',title:'Cada jornada, organizada.',copy:'Recibe el estado de tus viajes, ocupación, cobros, personal y mantenimiento. La IA podrá resolver conflictos operativos y ejecutar las acciones permitidas, con confirmación para decisiones críticas.',image:'ops',alt:'Equipo revisando las operaciones de transporte',badge:'Demostración de la experiencia prevista',links:[['super-dia','Explorar jornada'],['super-control','Explorar acciones']]},
+  ],
+};
+
+function superControl() {
+  return '<div class="wrap super-detail"><p class="eyebrow">Super Premium · Experiencia prevista</p><h2>Operación por IA</h2><p>La inteligencia artificial consulta el modelo del mundo de la empresa, detecta conflictos y ejecuta acciones mediante las capacidades autorizadas. El titular define las reglas, revisa las excepciones y conserva el control.</p><div class="super-grid"><article><h3>Programación</h3><p>Coordinar vehículos, conductores, horarios y capacidad.</p></article><article><h3>Mantenimiento</h3><p>Detectar vencimientos y organizar intervenciones compatibles con la operación.</p></article><article><h3>Ventas y finanzas</h3><p>Analizar demanda, cobros y gastos con datos autorizados.</p></article><article><h3>Control empresarial</h3><p>Automatizar tareas permitidas, registrar acciones y solicitar aprobación para decisiones críticas.</p></article></div><p class="premium-note">Actualmente: informes, alertas y propuestas autorizadas en desarrollo. La ejecución autónoma integral y la IA suministrada por CONECTA están previstas para el piloto.</p><a class="commercial-button" href="#super-dia">Ver informe diario</a></div>';
+}
+function superDay() {
+  return '<div class="wrap super-detail"><p class="eyebrow">Ejemplo ilustrativo · 06:00</p><h2>Tu operación de hoy</h2><div class="super-grid"><article><strong>12</strong><p>Salidas programadas</p></article><article><strong>184</strong><p>Boletos vendidos</p></article><article><strong>76%</strong><p>Ocupación estimada</p></article><article><strong>2</strong><p>Situaciones por resolver</p></article></div><h3>Acciones de la inteligencia artificial</h3><p>Detectar una salida sin conductor y una unidad próxima a mantenimiento. Consultar alternativas disponibles y preparar las acciones autorizadas. El responsable confirma los cambios críticos.</p><p class="premium-note">Datos ficticios. Informe y alertas disponibles en desarrollo; ejecución autónoma integral prevista.</p><a class="commercial-button" href="#super-control">Ver control autónomo</a></div>';
+}
 
 function closingScene() {
   return `<section class="cinema-open closing" id="asociar" aria-labelledby="close-title">
@@ -202,11 +217,11 @@ function simulator() {
 function plans() {
   return `<section class="plans scene paper" aria-labelledby="plans-title">
     <div class="wrap plans-layout">
-      <div>${sectionTitle('RutasEC Standard y Premium', 'Crece con nosotros.', 'id="plans-title"')}</div>
+      <div>${sectionTitle('RutasEC Standard, Premium y Super Premium', 'Crece con nosotros.', 'id="plans-title"')}</div>
       <p>Con Standard puedes incorporar tus viajes a la red y gestionar las reservas que recibes. Premium suma una mini app pública personalizable y un panel privado donde tu equipo gestiona empleados, vehículos, salidas, reservas, cobros y facturación.</p>
       <div class="compare">
-        <table aria-describedby="compare-note"><thead><tr><th scope="col">Capacidades</th><th scope="col">Standard<span>Sin mensualidad</span></th><th scope="col">Premium<span>Suscripción · Consultar</span></th></tr></thead>
-        <tbody>${comparison.map(([label,a,b]) => `<tr><th scope="row">${label}</th><td>${a ? 'Incluido' : '<span aria-label="Fuera del plan">—</span>'}</td><td>${b ? (a ? 'Incluido' : 'Previsto') : '<span aria-label="Fuera del plan">—</span>'}</td></tr>`).join('')}</tbody></table>
+        <table aria-describedby="compare-note"><thead><tr><th scope="col">Capacidades</th><th scope="col">Standard<span>Sin mensualidad</span></th><th scope="col">Premium<span>Suscripción · Consultar</span></th><th scope="col">Super Premium<span>Consultar piloto</span></th></tr></thead>
+        <tbody>${comparison.map(([label,a,b]) => `<tr><th scope="row">${label}</th><td>${a ? 'Incluido' : '<span aria-label="Fuera del plan">—</span>'}</td><td>${b ? (a ? 'Incluido' : 'Previsto') : '<span aria-label="Fuera del plan">—</span>'}</td><td>${b ? 'Incluido / previsto según módulo' : '—'}</td></tr>`).join('')}<tr><th scope="row">Operación empresarial por inteligencia artificial</th><td>—</td><td>Informes y alertas</td><td>Control autónomo · previsto</td></tr></tbody></table>
         <p id="compare-note">La demostración ilustra el alcance empresarial previsto de Premium. Consulta la disponibilidad de cada módulo e integración al solicitar una demostración.</p>
       </div>
       <a class="ink-link" href="#asociar">Consultar un plan ${chevron}</a>
@@ -247,8 +262,10 @@ function footer() {
 }
 
 export function render() {
-  return `${navigation()}<main>${openScene()}${network()}${story(travel)}${story(passenger)}${story(operators)}${story(enterprise)}${closingScene()}</main>
+  return `${navigation()}<main>${openScene()}${network()}${story(travel)}${story(passenger)}${story(operators)}${story(enterprise)}${story(intelligent)}${closingScene()}</main>
     ${renderPremiumDemo()}
+    ${dialog('super-control', 'Super Premium · Control autónomo', superControl())}
+    ${dialog('super-dia', 'Super Premium · Informe diario', superDay())}
     ${dialog('tracking-demo', 'Seguimiento del viaje', tracking())}
     ${dialog('simulador', 'Simulador comercial', simulator())}
     ${dialog('planes', 'Planes RutasEC', plans())}
