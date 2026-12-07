@@ -128,14 +128,173 @@ const operators = {
 };
 
 const enterprise = {
-  id: 'premium', label: 'RutasEC Premium', title: 'Tu marca. Toda tu operación.',
-  beats: [
-    { label: 'Tu mini app', title: 'Un espacio con tu marca', copy: 'Personaliza tu perfil, logotipo, colores y servicios. Comparte tu enlace para vender en tu propia mini app y mantén tus salidas visibles en el buscador de RutasEC.', image: 'premium-ventas', alt: 'Pasajera haciendo una reserva desde el teléfono', preview: ['Vista de una operadora', 'Andes Movilidad', 'Rutas · Horarios · Reservar'], links: [['premium-marca', 'Probar personalización'], ['premium-demo', 'Ver ejemplos de marca']] },
-    { label: 'Operaciones', title: 'Cada salida, coordinada', copy: 'Asigna a una persona y a un vehículo desde despacho. Durante el viaje, el equipo consulta en qué ruta va la unidad, quién conduce y a qué hora llegará.', image: 'premium-despacho', alt: 'Responsable de despacho supervisando una flota de transporte ecuatoriana', preview: ['Centro de operaciones', 'Cuenca → Guayaquil', 'Vehículo y conductor asignados'], links: [['premium-operaciones', 'Abrir mapa de flota']] },
-    { label: 'Flota y equipo', title: 'Tu flota lista para salir', copy: 'Consulta el odómetro, los documentos y el próximo mantenimiento de cada unidad. Vincula los turnos y licencias de tus conductores a los viajes que tienen asignados.', image: 'premium-taller', alt: 'Mecánico y conductor revisan una furgoneta en el taller', preview: ['Ficha del vehículo', 'Revisión programada', 'Disponible después del servicio'], links: [['premium-flota', 'Ver ficha del vehículo'], ['premium-personal', 'Ver perfil del empleado']] },
-    { label: 'Ventas y caja', title: 'Del boleto a la caja', copy: 'Cada reserva se relaciona con su pasajero y su viaje. Registra cobros, pagos y gastos por unidad y consulta los comprobantes asociados en Finanzas.', image: 'premium-finanzas', alt: 'Dos personas de una operadora revisan los comprobantes del día', preview: ['Venta directa', 'Boleto confirmado', 'Cobro vinculado al viaje'], links: [['premium-ventas', 'Simular una reserva'], ['premium-finanzas', 'Abrir Finanzas']] },
-    { label: 'Reportes', title: 'Decide con tu operación a la vista', copy: 'Compara ocupación, ventas y costos por ruta o vehículo. La suscripción reúne reportes, gestión y comercialización con el alcance acordado para tu operadora.', image: 'ops', alt: 'Equipo de una operadora revisando resultados de operación', preview: ['Reportes de operación', 'Rendimiento por ruta', 'Ventas · Ocupación · Costos'], links: [['premium-reportes', 'Explorar reportes'], ['premium-conectada', 'Ver el flujo completo'], ['premium-suscripcion', 'Consultar suscripción']] },
-  ],
+  "id": "premium",
+  "label": "RutasEC Premium · 01 / 03",
+  "title": "Toda tu empresa en una sola aplicación.",
+  "beats": [
+    {
+      "label": "Centro de control",
+      "title": "Tu operación, en una sola vista",
+      "copy": "Consulta las salidas del día, vehículos, conductores, reservas y alertas desde tu centro de operaciones.",
+      "image": "premium-despacho",
+      "alt": "Equipo de despacho de una operadora",
+      "links": [
+        [
+          "premium-demo",
+          "Explorar la aplicación"
+        ],
+        [
+          "premium-operaciones",
+          "Abrir centro de operaciones"
+        ]
+      ]
+    },
+    {
+      "label": "Flota en vivo",
+      "title": "Sigue cada vehículo",
+      "copy": "Conoce dónde está cada unidad, su recorrido, estado, conductor y hora estimada de llegada.",
+      "image": "fleet",
+      "alt": "Flota de vehículos de transporte",
+      "links": [
+        [
+          "premium-operaciones",
+          "Abrir mapa de flota"
+        ]
+      ]
+    },
+    {
+      "label": "Tu propia app",
+      "title": "Tu marca, tus pasajeros",
+      "copy": "Vende directamente desde una aplicación con tu logotipo, colores, rutas y servicios.",
+      "image": "premium-ventas",
+      "alt": "Pasajera consultando una reserva",
+      "links": [
+        [
+          "premium-marca",
+          "Personalizar mi aplicación"
+        ],
+        [
+          "premium-demo",
+          "Ver ejemplos de marca"
+        ]
+      ]
+    }
+  ]
+};
+
+const enterpriseManagement = {
+  "id": "premium-gestion",
+  "label": "RutasEC Premium · 02 / 03",
+  "title": "Control total de tu operación.",
+  "beats": [
+    {
+      "label": "Personal",
+      "title": "Todo tu equipo",
+      "copy": "Administra empleados, conductores, turnos, licencias y asignaciones de trabajo.",
+      "image": "premium-despacho",
+      "alt": "Personal de despacho de una empresa de transporte",
+      "links": [
+        [
+          "premium-personal",
+          "Explorar personal"
+        ]
+      ]
+    },
+    {
+      "label": "Vehículos",
+      "title": "Tu flota siempre preparada",
+      "copy": "Controla documentos, kilometraje, combustible y mantenimiento de cada unidad.",
+      "image": "premium-taller",
+      "alt": "Mecánico y conductor revisando una furgoneta",
+      "links": [
+        [
+          "premium-flota",
+          "Abrir ficha del vehículo"
+        ]
+      ]
+    },
+    {
+      "label": "Viajes y QR",
+      "title": "De la salida al embarque",
+      "copy": "Organiza rutas, horarios y cupos. Asigna vehículos y conductores, y registra el abordaje con QR.",
+      "image": "qr",
+      "alt": "Validación de un boleto digital antes del embarque",
+      "links": [
+        [
+          "premium-conectada",
+          "Explorar el viaje completo"
+        ]
+      ]
+    },
+    {
+      "label": "Ventas",
+      "title": "Todas tus ventas conectadas",
+      "copy": "Gestiona reservas, boletos, pasajeros y ocupación de todos tus canales desde un mismo lugar.",
+      "image": "premium-ventas",
+      "alt": "Pasajera reservando desde el teléfono",
+      "links": [
+        [
+          "premium-ventas",
+          "Abrir gestión de ventas"
+        ]
+      ]
+    }
+  ]
+};
+
+const enterpriseFinance = {
+  "id": "premium-administracion",
+  "label": "RutasEC Premium · 03 / 03",
+  "title": "Administración y rentabilidad.",
+  "beats": [
+    {
+      "label": "Finanzas",
+      "title": "Cada dólar de tu empresa",
+      "copy": "Controla ingresos, gastos, cuentas por cobrar y pagar, caja y facturación.",
+      "image": "premium-finanzas",
+      "alt": "Equipo revisando las cuentas de una operadora",
+      "links": [
+        [
+          "premium-finanzas",
+          "Abrir finanzas"
+        ]
+      ]
+    },
+    {
+      "label": "Administración",
+      "title": "Nómina, pagos y proveedores",
+      "copy": "Gestiona remuneraciones, anticipos, liquidaciones y pagos vinculados a tu operación.",
+      "image": "premium-finanzas",
+      "alt": "Personal administrativo revisando comprobantes",
+      "links": [
+        [
+          "premium-personal",
+          "Ver nómina y personal"
+        ],
+        [
+          "premium-finanzas",
+          "Ver pagos y liquidaciones"
+        ]
+      ]
+    },
+    {
+      "label": "Rentabilidad",
+      "title": "Conoce el rendimiento de tu empresa",
+      "copy": "Compara ocupación, ventas, costos y rentabilidad por ruta, vehículo y servicio.",
+      "image": "ops",
+      "alt": "Equipo revisando los resultados de operación",
+      "links": [
+        [
+          "premium-reportes",
+          "Explorar reportes"
+        ],
+        [
+          "premium-suscripcion",
+          "Conocer la suscripción"
+        ]
+      ]
+    }
+  ]
 };
 
 function closingScene() {
@@ -247,7 +406,7 @@ function footer() {
 }
 
 export function render() {
-  return `${navigation()}<main>${openScene()}${network()}${story(travel)}${story(passenger)}${story(operators)}${story(enterprise)}${closingScene()}</main>
+  return `${navigation()}<main>${openScene()}${network()}${story(travel)}${story(passenger)}${story(operators)}${story(enterprise)}${story(enterpriseManagement)}${story(enterpriseFinance)}${closingScene()}</main>
     ${renderPremiumDemo()}
     ${dialog('tracking-demo', 'Seguimiento del viaje', tracking())}
     ${dialog('simulador', 'Simulador comercial', simulator())}
