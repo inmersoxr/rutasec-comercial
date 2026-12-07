@@ -136,8 +136,8 @@ const enterprise = {
       "label": "Centro de control",
       "title": "Tu operación, en una sola vista",
       "copy": "Consulta las salidas del día, vehículos, conductores, reservas y alertas desde tu centro de operaciones.",
-      "image": "premium-despacho",
-      "alt": "Equipo de despacho de una operadora",
+      "image": "p01-control",
+      "alt": "Equipo de despacho supervisando salidas y vehículos desde el centro de operaciones",
       "links": [
         [
           "premium-demo",
@@ -153,8 +153,8 @@ const enterprise = {
       "label": "Flota en vivo",
       "title": "Sigue cada vehículo",
       "copy": "Conoce dónde está cada unidad, su recorrido, estado, conductor y hora estimada de llegada.",
-      "image": "fleet",
-      "alt": "Flota de vehículos de transporte",
+      "image": "p02-live-fleet",
+      "alt": "Seguimiento digital del recorrido y la posición de las unidades de transporte",
       "links": [
         [
           "premium-operaciones",
@@ -166,8 +166,8 @@ const enterprise = {
       "label": "Tu propia app",
       "title": "Tu marca, tus pasajeros",
       "copy": "Vende directamente desde una aplicación con tu logotipo, colores, rutas y servicios.",
-      "image": "premium-ventas",
-      "alt": "Pasajera consultando una reserva",
+      "image": "p03-brand-app",
+      "alt": "Pasajera usando la aplicación móvil de una operadora para consultar su viaje",
       "links": [
         [
           "premium-marca",
@@ -191,8 +191,8 @@ const enterpriseManagement = {
       "label": "Personal",
       "title": "Todo tu equipo",
       "copy": "Administra empleados, conductores, turnos, licencias y asignaciones de trabajo.",
-      "image": "premium-despacho",
-      "alt": "Personal de despacho de una empresa de transporte",
+      "image": "p04-team",
+      "alt": "Responsable de personal coordinando turnos con el equipo de conducción",
       "links": [
         [
           "premium-personal",
@@ -204,8 +204,8 @@ const enterpriseManagement = {
       "label": "Vehículos",
       "title": "Tu flota siempre preparada",
       "copy": "Controla documentos, kilometraje, combustible y mantenimiento de cada unidad.",
-      "image": "premium-taller",
-      "alt": "Mecánico y conductor revisando una furgoneta",
+      "image": "p05-vehicle-care",
+      "alt": "Revisión técnica de un vehículo con una ficha de mantenimiento digital",
       "links": [
         [
           "premium-flota",
@@ -217,8 +217,8 @@ const enterpriseManagement = {
       "label": "Viajes y QR",
       "title": "De la salida al embarque",
       "copy": "Organiza rutas, horarios y cupos. Asigna vehículos y conductores, y registra el abordaje con QR.",
-      "image": "qr",
-      "alt": "Validación de un boleto digital antes del embarque",
+      "image": "p06-boarding-qr",
+      "alt": "Validación de un boleto por QR junto a la puerta del vehículo",
       "links": [
         [
           "premium-conectada",
@@ -230,8 +230,8 @@ const enterpriseManagement = {
       "label": "Ventas",
       "title": "Todas tus ventas conectadas",
       "copy": "Gestiona reservas, boletos, pasajeros y ocupación de todos tus canales desde un mismo lugar.",
-      "image": "premium-ventas",
-      "alt": "Pasajera reservando desde el teléfono",
+      "image": "p07-sales",
+      "alt": "Agente de ventas consultando reservas en una taquilla de transporte",
       "links": [
         [
           "premium-ventas",
@@ -251,8 +251,8 @@ const enterpriseFinance = {
       "label": "Finanzas",
       "title": "Cada dólar de tu empresa",
       "copy": "Controla ingresos, gastos, cuentas por cobrar y pagar, caja y facturación.",
-      "image": "premium-finanzas",
-      "alt": "Equipo revisando las cuentas de una operadora",
+      "image": "p08-finance",
+      "alt": "Responsable de caja conciliando movimientos y comprobantes de una operadora",
       "links": [
         [
           "premium-finanzas",
@@ -264,8 +264,8 @@ const enterpriseFinance = {
       "label": "Administración",
       "title": "Nómina, pagos y proveedores",
       "copy": "Gestiona remuneraciones, anticipos, liquidaciones y pagos vinculados a tu operación.",
-      "image": "premium-finanzas",
-      "alt": "Personal administrativo revisando comprobantes",
+      "image": "p09-payroll",
+      "alt": "Responsable administrativo revisando pagos, nómina y documentos de proveedores",
       "links": [
         [
           "premium-personal",
@@ -281,8 +281,8 @@ const enterpriseFinance = {
       "label": "Rentabilidad",
       "title": "Conoce el rendimiento de tu empresa",
       "copy": "Compara ocupación, ventas, costos y rentabilidad por ruta, vehículo y servicio.",
-      "image": "ops",
-      "alt": "Equipo revisando los resultados de operación",
+      "image": "p10-performance",
+      "alt": "Equipo analizando resultados de rutas y vehículos en un tablero de indicadores",
       "links": [
         [
           "premium-reportes",
@@ -306,22 +306,22 @@ const superPremium = {
       "label": "Comprende",
       "title": "Comprende",
       "copy": "Una inteligencia que conoce tu empresa y comprende lo que sucede en ella.",
-      "image": "ops",
-      "alt": "Centro de operaciones de una empresa de transporte"
+      "image": "s01-understands",
+      "alt": "Red digital que relaciona rutas, vehículos y puntos de una operación de transporte"
     },
     {
       "label": "Decide",
       "title": "Decide",
       "copy": "Analiza situaciones y determina las acciones necesarias.",
-      "image": "premium-despacho",
-      "alt": "Responsable de operaciones consultando sus pantallas"
+      "image": "s02-decides",
+      "alt": "Interfaz que compara alternativas operativas y destaca la opción elegida"
     },
     {
       "label": "Ejecuta",
       "title": "Ejecuta",
       "copy": "Realiza las operaciones sin que tengas que intervenir constantemente.",
-      "image": "fleet",
-      "alt": "Flota de una empresa de transporte"
+      "image": "s03-executes",
+      "alt": "Señal digital que activa una salida real de la flota"
     }
   ]
 };
@@ -335,22 +335,22 @@ const superPremiumOperation = {
       "label": "Se anticipa",
       "title": "Se anticipa",
       "copy": "Identifica problemas y oportunidades antes de que requieran tu atención.",
-      "image": "premium-taller",
-      "alt": "Revisión de una unidad de transporte"
+      "image": "s04-anticipates",
+      "alt": "Centro de operaciones vacío de noche con un sistema de previsión activo"
     },
     {
       "label": "Se comunica",
       "title": "Se comunica",
       "copy": "Conversa contigo, coordina a tu equipo y te mantiene informado.",
-      "image": "premium-ventas",
-      "alt": "Persona utilizando un teléfono"
+      "image": "s05-communicates",
+      "alt": "Responsable de una operadora hablando con un asistente de inteligencia artificial desde su teléfono"
     },
     {
       "label": "Sigue tus reglas",
       "title": "Sigue tus reglas",
       "copy": "Opera bajo tus objetivos, permisos y autorizaciones. Tú mantienes el control.",
-      "image": "premium-finanzas",
-      "alt": "Responsables de una empresa revisando sus operaciones",
+      "image": "s06-sets-rules",
+      "alt": "Propietario configurando permisos y límites para el agente de inteligencia artificial",
       "links": [
         [
           "incorporacion",
