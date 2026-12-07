@@ -9,7 +9,7 @@ const logo = `<img class="brand-logo" src="${media}logo.svg" alt="RutasEC" width
 
 const navLinks = [
   ['ecuador', 'Inicio'], ['red', 'Destinos'], ['modalidades', 'Cómo funciona'],
-  ['pasajero', 'Pasajeros'], ['standard', 'Standard'], ['premium', 'Premium'], ['asociar', 'Contacto'],
+  ['pasajero', 'Pasajeros'], ['standard', 'Standard'], ['premium', 'Premium'], ['super-premium', 'Super Premium'], ['asociar', 'Contacto'],
 ];
 
 export function photo(name, alt, { eager = false, className = '' } = {}) {
@@ -297,6 +297,106 @@ const enterpriseFinance = {
   ]
 };
 
+const superPremium = {
+  "id": "super-premium",
+  "label": "RutasEC Super Premium · 01 / 03",
+  "title": "Tu empresa operada por inteligencia artificial.",
+  "beats": [
+    {
+      "label": "Operación autónoma",
+      "title": "La operación diaria",
+      "copy": "La inteligencia artificial organiza y ejecuta la operación diaria.",
+      "image": "ops",
+      "alt": "Centro de operaciones de una empresa de transporte"
+    },
+    {
+      "label": "Tu jornada",
+      "title": "Tu jornada organizada",
+      "copy": "Cada mañana recibe el estado de tu empresa y las acciones realizadas.",
+      "image": "premium-despacho",
+      "alt": "Responsable de operaciones consultando sus pantallas"
+    },
+    {
+      "label": "Comunicación",
+      "title": "Conversa con tu empresa",
+      "copy": "Consulta información y da instrucciones directamente.",
+      "image": "premium-ventas",
+      "alt": "Persona utilizando un teléfono"
+    }
+  ]
+};
+
+const superPremiumOperation = {
+  "id": "super-premium-operacion",
+  "label": "RutasEC Super Premium · 02 / 03",
+  "title": "Una operación que se anticipa.",
+  "beats": [
+    {
+      "label": "Viajes",
+      "title": "Salidas programadas",
+      "copy": "Programa salidas según la demanda y disponibilidad.",
+      "image": "minibus",
+      "alt": "Vehículo de transporte en una carretera ecuatoriana"
+    },
+    {
+      "label": "Personal y flota",
+      "title": "Cada recurso en su lugar",
+      "copy": "Coordina conductores, vehículos, horarios y asignaciones.",
+      "image": "fleet",
+      "alt": "Personal de una operadora junto a su flota"
+    },
+    {
+      "label": "Mantenimiento",
+      "title": "Antes de que ocurra una falla",
+      "copy": "Anticipa revisiones y programa intervenciones.",
+      "image": "premium-taller",
+      "alt": "Mecánico revisando una unidad de transporte"
+    },
+    {
+      "label": "Incidencias",
+      "title": "Una respuesta a tiempo",
+      "copy": "Detecta problemas, ejecuta soluciones y coordina al personal.",
+      "image": "premium-despacho",
+      "alt": "Personal de despacho supervisando los viajes"
+    }
+  ]
+};
+
+const superPremiumResults = {
+  "id": "super-premium-resultados",
+  "label": "RutasEC Super Premium · 03 / 03",
+  "title": "Una empresa que optimiza sus resultados.",
+  "beats": [
+    {
+      "label": "Ventas",
+      "title": "Inteligencia comercial",
+      "copy": "Optimiza frecuencias, ocupación y oportunidades de venta.",
+      "image": "booking",
+      "alt": "Pasajera consultando los servicios de transporte"
+    },
+    {
+      "label": "Finanzas",
+      "title": "Gestión financiera",
+      "copy": "Supervisa ingresos, gastos, cobranzas y compromisos de pago.",
+      "image": "premium-finanzas",
+      "alt": "Equipo administrativo revisando las cuentas"
+    },
+    {
+      "label": "Tus reglas",
+      "title": "Tú estableces las reglas",
+      "copy": "Define los objetivos, límites y decisiones que requieren tu autorización.",
+      "image": "ops",
+      "alt": "Responsables de una empresa revisando sus operaciones",
+      "links": [
+        [
+          "incorporacion",
+          "Solicitar una demostración"
+        ]
+      ]
+    }
+  ]
+};
+
 function closingScene() {
   return `<section class="cinema-open closing" id="asociar" aria-labelledby="close-title">
     ${photo('coast', 'Furgoneta en una carretera ecuatoriana hacia el horizonte')}
@@ -406,7 +506,7 @@ function footer() {
 }
 
 export function render() {
-  return `${navigation()}<main>${openScene()}${network()}${story(travel)}${story(passenger)}${story(operators)}${story(enterprise)}${story(enterpriseManagement)}${story(enterpriseFinance)}${closingScene()}</main>
+  return `${navigation()}<main>${openScene()}${network()}${story(travel)}${story(passenger)}${story(operators)}${story(enterprise)}${story(enterpriseManagement)}${story(enterpriseFinance)}${story(superPremium)}${story(superPremiumOperation)}${story(superPremiumResults)}${closingScene()}</main>
     ${renderPremiumDemo()}
     ${dialog('tracking-demo', 'Seguimiento del viaje', tracking())}
     ${dialog('simulador', 'Simulador comercial', simulator())}
