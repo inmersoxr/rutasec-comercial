@@ -299,93 +299,57 @@ const enterpriseFinance = {
 
 const superPremium = {
   "id": "super-premium",
-  "label": "RutasEC Super Premium · 01 / 03",
+  "label": "RutasEC Super Premium · 01 / 02",
   "title": "Tu empresa operada por inteligencia artificial.",
   "beats": [
     {
-      "label": "Operación autónoma",
-      "title": "La operación diaria",
-      "copy": "La inteligencia artificial organiza y ejecuta la operación diaria.",
+      "label": "Comprende",
+      "title": "Comprende",
+      "copy": "Una inteligencia que conoce tu empresa y comprende lo que sucede en ella.",
       "image": "ops",
       "alt": "Centro de operaciones de una empresa de transporte"
     },
     {
-      "label": "Tu jornada",
-      "title": "Tu jornada organizada",
-      "copy": "Cada mañana recibe el estado de tu empresa y las acciones realizadas.",
+      "label": "Decide",
+      "title": "Decide",
+      "copy": "Analiza situaciones y determina las acciones necesarias.",
       "image": "premium-despacho",
       "alt": "Responsable de operaciones consultando sus pantallas"
     },
     {
-      "label": "Comunicación",
-      "title": "Conversa con tu empresa",
-      "copy": "Consulta información y da instrucciones directamente.",
-      "image": "premium-ventas",
-      "alt": "Persona utilizando un teléfono"
+      "label": "Ejecuta",
+      "title": "Ejecuta",
+      "copy": "Realiza las operaciones sin que tengas que intervenir constantemente.",
+      "image": "fleet",
+      "alt": "Flota de una empresa de transporte"
     }
   ]
 };
 
 const superPremiumOperation = {
   "id": "super-premium-operacion",
-  "label": "RutasEC Super Premium · 02 / 03",
-  "title": "Una operación que se anticipa.",
+  "label": "RutasEC Super Premium · 02 / 02",
+  "title": "Tú diriges. La inteligencia artificial opera.",
   "beats": [
     {
-      "label": "Viajes",
-      "title": "Salidas programadas",
-      "copy": "Programa salidas según la demanda y disponibilidad.",
-      "image": "minibus",
-      "alt": "Vehículo de transporte en una carretera ecuatoriana"
-    },
-    {
-      "label": "Personal y flota",
-      "title": "Cada recurso en su lugar",
-      "copy": "Coordina conductores, vehículos, horarios y asignaciones.",
-      "image": "fleet",
-      "alt": "Personal de una operadora junto a su flota"
-    },
-    {
-      "label": "Mantenimiento",
-      "title": "Antes de que ocurra una falla",
-      "copy": "Anticipa revisiones y programa intervenciones.",
+      "label": "Se anticipa",
+      "title": "Se anticipa",
+      "copy": "Identifica problemas y oportunidades antes de que requieran tu atención.",
       "image": "premium-taller",
-      "alt": "Mecánico revisando una unidad de transporte"
+      "alt": "Revisión de una unidad de transporte"
     },
     {
-      "label": "Incidencias",
-      "title": "Una respuesta a tiempo",
-      "copy": "Detecta problemas, ejecuta soluciones y coordina al personal.",
-      "image": "premium-despacho",
-      "alt": "Personal de despacho supervisando los viajes"
-    }
-  ]
-};
-
-const superPremiumResults = {
-  "id": "super-premium-resultados",
-  "label": "RutasEC Super Premium · 03 / 03",
-  "title": "Una empresa que optimiza sus resultados.",
-  "beats": [
-    {
-      "label": "Ventas",
-      "title": "Inteligencia comercial",
-      "copy": "Optimiza frecuencias, ocupación y oportunidades de venta.",
-      "image": "booking",
-      "alt": "Pasajera consultando los servicios de transporte"
+      "label": "Se comunica",
+      "title": "Se comunica",
+      "copy": "Conversa contigo, coordina a tu equipo y te mantiene informado.",
+      "image": "premium-ventas",
+      "alt": "Persona utilizando un teléfono"
     },
     {
-      "label": "Finanzas",
-      "title": "Gestión financiera",
-      "copy": "Supervisa ingresos, gastos, cobranzas y compromisos de pago.",
+      "label": "Sigue tus reglas",
+      "title": "Sigue tus reglas",
+      "copy": "Opera bajo tus objetivos, permisos y autorizaciones. Tú mantienes el control.",
       "image": "premium-finanzas",
-      "alt": "Equipo administrativo revisando las cuentas"
-    },
-    {
-      "label": "Tus reglas",
-      "title": "Tú estableces las reglas",
-      "copy": "Define los objetivos, límites y decisiones que requieren tu autorización.",
-      "image": "ops",
       "alt": "Responsables de una empresa revisando sus operaciones",
       "links": [
         [
@@ -506,7 +470,7 @@ function footer() {
 }
 
 export function render() {
-  return `${navigation()}<main>${openScene()}${network()}${story(travel)}${story(passenger)}${story(operators)}${story(enterprise)}${story(enterpriseManagement)}${story(enterpriseFinance)}${story(superPremium)}${story(superPremiumOperation)}${story(superPremiumResults)}${closingScene()}</main>
+  return `${navigation()}<main>${openScene()}${network()}${story(travel)}${story(passenger)}${story(operators)}${story(enterprise)}${story(enterpriseManagement)}${story(enterpriseFinance)}${story(superPremium)}${story(superPremiumOperation)}${closingScene()}</main>
     ${renderPremiumDemo()}
     ${dialog('tracking-demo', 'Seguimiento del viaje', tracking())}
     ${dialog('simulador', 'Simulador comercial', simulator())}
